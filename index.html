@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who's The One TH</title>
+  <meta name="description" content="Who's The One TH is a content production and publishing workflow for Buddhist short-form educational videos.">
+  <style>
+    :root { --ink:#1c1b18; --muted:#5d5a52; --line:#e7e3da; --accent:#a8741a; --bg:#fbf8f2; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+           color:var(--ink); background:var(--bg); line-height:1.6; }
+    .wrap { max-width:760px; margin:0 auto; padding:48px 24px 64px; }
+    header { display:flex; align-items:center; gap:16px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+    .logo { width:56px; height:56px; border-radius:14px; background:var(--accent);
+            display:flex; align-items:center; justify-content:center; color:#fff;
+            font-weight:700; font-size:22px; flex:0 0 auto; }
+    h1 { font-size:28px; margin:0; letter-spacing:.2px; }
+    .tag { color:var(--muted); margin:4px 0 0; font-size:15px; }
+    h2 { font-size:18px; margin:36px 0 10px; }
+    p { margin:10px 0; color:#322f29; }
+    ul { margin:10px 0; padding-left:20px; color:#322f29; }
+    li { margin:6px 0; }
+    .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px 22px; margin-top:18px; }
+    a { color:var(--accent); }
+    footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--line);
+             color:var(--muted); font-size:14px; display:flex; gap:18px; flex-wrap:wrap; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">WTO</div>
+      <div>
+        <h1>Who's The One TH</h1>
+        <p class="tag">A production and publishing workflow for Buddhist short-form educational videos.</p>
+      </div>
+    </header>
+
+    <h2>What this app does</h2>
+    <p>
+      Who's The One TH is an owner-operated tool that helps a single creator produce
+      short Thai-language Buddhist educational videos and publish them to the creator's
+      own social accounts. The same finished video is published across YouTube, Facebook,
+      Instagram, and TikTok.
+    </p>
+
+    <h2>How it uses TikTok</h2>
+    <div class="card">
+      <p>The app integrates with TikTok for Developers so the account owner can publish
+      their own content to their own TikTok profile:</p>
+      <ul>
+        <li><strong>Login Kit</strong> &mdash; the owner signs in with TikTok and authorizes the app
+        (<code>user.info.basic</code> to read the basic profile: open id, avatar, display name).</li>
+        <li><strong>Content Posting API</strong> &mdash; the finished video is sent to the owner's
+        TikTok account as a draft (<code>video.upload</code>) for the creator to review and post,
+        or posted directly to the creator's profile (<code>video.publish</code>).</li>
+      </ul>
+      <p>All publishing is initiated by the account owner for their own account. The app does
+      not post on behalf of other users and does not sell products or process payments.</p>
+    </div>
+
+    <h2>Content</h2>
+    <p>
+      Videos are calm, respectful Dharma teachings in a traditional voice &mdash; everyday
+      problems (work, money, family, stress) answered with timeless Buddhist guidance.
+    </p>
+
+    <footer>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <span>Contact: numamuletsthailand@gmail.com</span>
+    </footer>
+  </div>
+</body>
+</html>
